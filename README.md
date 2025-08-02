@@ -303,17 +303,10 @@ docker run -p 8080:8080 mile-vaganam-backend
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 👥 Team
 
-- **Mathi029** - Project Lead & Full Stack Developer
-
-## 📞 Support
-
-For support, email support@milevaganam.com or create an issue in this repository.
+- **cbeAbishek** - Project Lead & Full Stack Developer
 
 ## 🔮 Future Enhancements
 
